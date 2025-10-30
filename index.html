@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dev Bhadra — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --muted:#9aa5b1;
+      --accent:#7c5cff;
+      --glass: rgba(255,255,255,0.04);
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef6;background:linear-gradient(180deg,#05060a 0%, #071226 100%);}
+    .container{max-width:1000px;margin:36px auto;padding:28px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:110px;height:110px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#3ec7c2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:36px;color:white;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:22px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 30px rgba(3,6,15,0.6);}
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .section-title h2{margin:0;font-size:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:var(--glass);padding:8px 10px;border-radius:999px;font-weight:600;color:var(--muted);font-size:13px}
+
+    .projects .project{border-radius:10px;padding:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));margin-bottom:12px}
+    .project h3{margin:0 0 6px;font-size:15px}
+    .muted{color:var(--muted);font-size:13px}
+
+    .contact a{display:inline-block;margin-right:10px;text-decoration:none;color:var(--accent);font-weight:600}
+
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr;}
+      .avatar{width:88px;height:88px;font-size:28px}
+    }
+
+    /* small utility */
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#36c7c0);color:white;text-decoration:none;font-weight:700}
+    .toggle{font-size:13px;color:var(--muted)}
+
+    /* code block look for technical skills */
+    .code-like{background:#071229;padding:10px;border-radius:8px;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace;font-size:13px;color:#bcd7ff}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">DB</div>
+      <div>
+        <h1>Dev Bhadra</h1>
+        <p class="lead">B.Tech Cyber Security | Web Developer — Mumbai, Maharashtra</p>
+        <p class="muted">Cyber Security enthusiast with hands-on experience in web development, system auditing and IDS tooling. Research author in IEEE ICCCNT 2025.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <div class="section-title">
+            <h2>About Me</h2>
+            <span class="muted">Creative • Problem Solver • Team Player</span>
+          </div>
+          <p>I am a B.Tech student in Cyber Security (Shah and Anchor Kutchhi Engineering College, 2023–2026). I build web experiences and work on system investigation, auditing, and intrusion detection platforms. I enjoy video editing & animation and bringing technical findings to clear, actionable reports.</p>
+          <hr style="margin:16px 0;border:0;border-top:1px solid rgba(255,255,255,0.03)">
+
+          <div class="section-title"><h2>Technical Skills</h2><span class="muted">Tools & Languages</span></div>
+          <div class="skills">
+            <span class="chip">Python</span>
+            <span class="chip">Java</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">HTML & CSS</span>
+            <span class="chip">React</span>
+            <span class="chip">Shopify</span>
+            <span class="chip">Odoo</span>
+            <span class="chip">SQL / MySQL</span>
+            <span class="chip">Linux / Kali</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">Figma</span>
+            <span class="chip">Adobe InDesign</span>
+          </div>
+
+          <hr style="margin:16px 0;border:0;border-top:1px solid rgba(255,255,255,0.03)">
+
+          <div class="section-title"><h2>Selected Projects</h2><span class="muted">Hands-on work</span></div>
+          <div class="projects">
+            <div class="project">
+              <h3>Linux Auditing Using Generative AI and Lynis Tool</h3>
+              <p class="muted">A system investigation workflow combining Lynis for auditing with generative AI to summarize findings and recommend remediation steps.</p>
+            </div>
+
+            <div class="project">
+              <h3>Intrusion Detection System Using Kali OS</h3>
+              <p class="muted">Implemented IDS concepts and detection rules using Kali and open-source tooling for network and host-based monitoring.</p>
+            </div>
+
+            <div class="project">
+              <h3>Blue Team Platform for System Investigation and Auditing</h3>
+              <p class="muted">Built a blue-team oriented platform to centralize logs, automate audits and present investigation results through dashboards and reports.</p>
+            </div>
+          </div>
+
+          <hr style="margin:16px 0;border:0;border-top:1px solid rgba(255,255,255,0.03)">
+
+          <div class="section-title"><h2>Publications & Achievements</h2><span class="muted">Research</span></div>
+          <p class="muted">Author of a research paper presented at IEEE ICCCNT-2025, IIT Indore.</p>
+
+        </section>
+
+        <section style="margin-top:16px" class="card">
+          <div class="section-title"><h2>Interests</h2><span class="muted">Outside of class</span></div>
+          <p>Video Editing & Animation — I work on motion graphics and short form video projects. I enjoy visual storytelling and applying creative design to technical topics.</p>
+
+          <div style="margin-top:12px" class="section-title"><h2>Soft Skills</h2><span class="muted">Team & Leadership</span></div>
+          <div class="skills">
+            <span class="chip">Creative</span>
+            <span class="chip">Leadership</span>
+            <span class="chip">Communication</span>
+            <span class="chip">Problem Solving</span>
+            <span class="chip">Management</span>
+            <span class="chip">Teamwork</span>
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <div class="section-title"><h2>Contact</h2><span class="muted">Get in touch</span></div>
+          <p class="muted">Mumbai, Maharashtra</p>
+          <p><strong>Phone:</strong> <a class="muted" href="tel:+919326194926">+91 93261 49426</a></p>
+          <p><strong>Email:</strong> <a class="muted" href="mailto:devbhadra2004@gmail.com">devbhadra2004@gmail.com</a></p>
+          <p><strong>LinkedIn:</strong> <a class="muted" href="https://linkedin.com/in/dev-bhadra-526225232" target="_blank">linkedin.com/in/dev-bhadra-526225232</a></p>
+          <p><strong>Address:</strong> Mumbai, Maharashtra</p>
+
+          <div style="margin-top:12px">
+            <a class="btn" href="/mnt/data/Resume.pdf" download>Download Resume (PDF)</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><h2>Education</h2><span class="muted">Academic</span></div>
+          <p><strong>Shah and Anchor Kutchhi Engineering College</strong><br><span class="muted">B.Tech — Cyber Security (2023–2026)</span></p>
+          <p style="margin-top:8px"><strong>KJ Somaiya College of Science and Commerce</strong><br><span class="muted">Higher Secondary Education, Science (2021–2023)</span></p>
+          <p style="margin-top:8px"><strong>Gopal Sharma Memorial School, Powai</strong></p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><h2>Languages</h2><span class="muted">Fluency</span></div>
+          <div class="skills" style="margin-top:8px">
+            <span class="chip">English</span>
+            <span class="chip">Hindi</span>
+            <span class="chip">Gujarati</span>
+            <span class="chip">Kutchhi</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><h2>Quick Links</h2><span class="muted">Portfolio</span></div>
+          <p class="muted"><a class="muted" href="#projects">Projects</a> · <a class="muted" href="#contact">Contact</a> · <a class="muted" href="#publications">Publications</a></p>
+        </div>
+
+      </aside>
+    </div>
+
+    <footer>
+      <div class="muted">© Dev Bhadra — B.Tech Cyber Security Student • Built for assignment</div>
+    </footer>
+  </div>
+</body>
+</html>
